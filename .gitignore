@@ -1,0 +1,24 @@
+# Node / Frontend
+frontend/node_modules
+frontend/dist
+
+# PHP / Laravel
+backend/vendor
+backend/storage
+backend/.env
+backend/.env.local
+backend/.env.*.backup
+backend/.phpunit.result.cache
+
+# Databases / logs
+backend/database/*.sqlite
+*.log
+
+# OS / Editor / Tooling
+.DS_Store
+Thumbs.db
+.cursor
+.vscode
+.idea
+*.iml
+
